@@ -1,6 +1,6 @@
 import random
 
-num = random.randint(1,10) # random number to guess
+num = random.randint(1,50) # random number to guess
 max_health = 10 # max number of trys
 health = 0 # health or trys
 
